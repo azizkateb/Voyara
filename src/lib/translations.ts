@@ -109,7 +109,7 @@ export const translations = {
       tagline: "Crafting extraordinary journeys since 2009",
       quickLinks: "Quick Links",
       services: "Services",
-      copyright: "© 2024 Voyara. All rights reserved.",
+      copyright: "© 2026 Voyara. All rights reserved.",
     }
   },
   ar: {
@@ -222,7 +222,7 @@ export const translations = {
       tagline: "نصمم رحلات استثنائية منذ عام 2009",
       quickLinks: "روابط سريعة",
       services: "الخدمات",
-      copyright: "© 2024 فويارا. جميع الحقوق محفوظة.",
+      copyright: "© 2026 فويارا. جميع الحقوق محفوظة.",
     }
   }
 };
